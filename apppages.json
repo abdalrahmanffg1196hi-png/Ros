@@ -2,5 +2,9 @@
   ".github/workflows/build-apk.yml": {
     "op": "add",
     "timestamp": 1796565498649
+  },
+  "checkser.json": {
+    "op": "add",
+    "timestamp": 1796568818674
   }
 }
