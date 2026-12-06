@@ -1,0 +1,63 @@
+{
+  "app_name": "مفكرة مهام",
+  "package_name": "com.tasks.task",
+  "version_code": 1,
+  "version_name": "1.0",
+  "asset_base_host": "ros.abdalrahmanffg1196hi-d07.workers.dev",
+  "colors": {
+    "primary": "#000000",
+    "primary_dark": "#000000",
+    "accent": "#000090",
+    "highlight": "#000090",
+    "control_normal": "#000090"
+  },
+  "permissions": [],
+  "output_format": "apk",
+  "min_sdk": 21,
+  "target_sdk": 36,
+  "ads": {
+    "enabled": false
+  },
+  "unity_ads": {
+    "enabled": false
+  },
+  "facebook_ads": {
+    "enabled": false
+  },
+  "firebase": {
+    "enabled": false
+  },
+  "analytics": {
+    "enabled": false
+  },
+  "billing": {
+    "enabled": false
+  },
+  "review": {
+    "enabled": false
+  },
+  "webview_check": {
+    "enabled": false,
+    "min_version": 120,
+    "force_version": 0
+  },
+  "update_mode": "visible",
+  "update_reload": false,
+  "update_toast": true,
+  "update_notif": false,
+  "deeplinks": {
+    "enabled": false
+  },
+  "widgets": {
+    "enabled": false
+  },
+  "ocr": {
+    "enabled": false
+  },
+  "intents": {},
+  "hardware": {},
+  "home_html_b64": null,
+  "icon_b64": null,
+  "icon_style": "adaptive",
+  "icon_bg": ""
+}
